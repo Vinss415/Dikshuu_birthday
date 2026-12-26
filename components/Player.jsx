@@ -65,7 +65,7 @@ export default function Player({ audio }) {
       {/* Song details */}
       <div className="flex-1 min-w-0">
         <b className="block text-sm leading-tight truncate">
-          I Am in LOVE
+          Unn Dino ki baat
         </b>
 
         <small className="block text-[.68rem] opacity-65">
